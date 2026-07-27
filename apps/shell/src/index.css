@@ -1,0 +1,6 @@
+/* Tidy accents and spacing */
+:root {
+  --accent: #7c3aed;
+  --accent-bg: rgba(124, 58, 237, 0.08);
+  --accent-border: rgba(124, 58, 237, 0.35);
+}
